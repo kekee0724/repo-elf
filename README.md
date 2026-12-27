@@ -1,5 +1,7 @@
 # 🎄 Repo Elf
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue) ![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)
+
 **A holiday personal dev assistant that lives on a [Fly Sprite](https://fly.io/sprites/).**
 
 Repo Elf wakes up on its Sprite, reads your GitHub notifications,

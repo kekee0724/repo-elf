@@ -1,0 +1,12 @@
+[project]
+name = "repo-elf"
+version = "1.0.0"
+description = "Holiday personal dev assistant for Fly Sprites: scores GitHub notifications into Naughty/Nice lists"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.repo-elf]
+# Zero third-party dependencies: Python standard library only.
+entrypoint = "app.py"
