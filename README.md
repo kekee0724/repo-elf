@@ -123,6 +123,17 @@ Environment variables: `PORT` (default `8080`),
 python3 -m unittest discover -s tests
 ```
 
+## Branches
+
+| Branch | Purpose | Status |
+| --- | --- | --- |
+| `main` | Stable code and docs | Maintained |
+| `docs/readme-20270102` | 2027-01-02 maintenance notes | Merged into `main` |
+
+## Recent maintenance
+
+- 2027-01-02: dependency audit — zero third-party dependencies (Python >=3.11 standard library only), nothing to upgrade; no code change. GitHub/Gitee mirrors kept in sync.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Made with 🎄 on a Fly Sprite.
